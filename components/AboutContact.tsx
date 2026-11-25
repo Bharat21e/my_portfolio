@@ -10,16 +10,16 @@ import {
 
 import Link from "next/link";
 import { IconType } from "react-icons";
-interface urlTyes{
-   Icon:IconType,
-   href:string,
-   label:string,
-   color:string,
+interface urlTyes {
+  Icon: IconType,
+  href: string,
+  label: string,
+  color: string,
 }
-const socials:urlTyes[] = [
+const socials: urlTyes[] = [
   {
     Icon: FiGithub,
-    color:"#444",
+    color: "#444",
     href: `https://github.com/${process.env.github_id}`,
     label: "GitHub"
   },
@@ -31,23 +31,24 @@ const socials:urlTyes[] = [
   },
   {
     Icon: FiYoutube,
-    color:"red",
+    color: "red",
     href: `https://youtube.com/@${process.env.Youtube_id}`,
     label: "YouTube"
   },
   {
     Icon: FiMail,
-    color:"white",
+    color: "white",
     href: `mailto:${process.env.Email_name}@gmail.com`,
     label: "Email"
   }
 ];
 
 export default function AboutContact() {
-  const email:string = `${process.env.Email_name}@gmail.com`;
+  const email: string = `${process.env.Email_name}@gmail.com`;
 
   return (
     <section className="split" data-reveal>
+
       <div id="about" className="card about">
         <div className="about-text">
           <h3>About Me</h3>
@@ -78,7 +79,7 @@ export default function AboutContact() {
         </p>
 
         <div className="socials">
-          {socials.map(({ Icon, href, label ,color}) => (
+          {socials.map(({ Icon, href, label, color }) => (
             <Link
               key={label}
               href={href}
@@ -87,7 +88,7 @@ export default function AboutContact() {
               target={label === "Email" ? undefined : "_blank"}
               rel={label === "Email" ? undefined : "noopener noreferrer"}
             >
-              <Icon size={22} style={{color:`${color}`}} />
+              <Icon size={22} style={{ color: `${color}` }} />
             </Link>
           ))}
         </div>
@@ -95,6 +96,7 @@ export default function AboutContact() {
         <Link href={`mailto:${process.env.Email_name}@gmail.com`} className="btn btn-primary">
           <FiSend /> Send Message <FiArrowRight />
         </Link>
+
       </div>
     </section>
 
