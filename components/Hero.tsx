@@ -1,5 +1,6 @@
+"use client"
 import { FiArrowRight, FiMail } from "react-icons/fi";
-
+import Link from "next/link"
 export default function Hero() {
   return (
     <section id="home" className="hero">
@@ -13,8 +14,8 @@ export default function Hero() {
           and solve real-world problems.
         </p>
         <div className="btn-row" data-hero>
-          <a href="#projects" className="btn btn-primary">View My Projects <FiArrowRight /></a>
-          <a href="#contact" className="btn btn-outline">Contact Me <FiMail /></a>
+          <Link href="#projects" className="btn btn-primary">View My Projects <FiArrowRight /></Link>
+          <Link href="#contact" className="btn btn-outline">Contact Me <FiMail /></Link>
         </div>
       </div>
 

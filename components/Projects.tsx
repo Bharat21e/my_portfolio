@@ -20,10 +20,10 @@ const projects : project[] = [
     href: "https://crosecircalgameforme.vercel.app/",
   },
   {
-    title: "Portfolio Website",
-    text: "A modern portfolio website with smooth animations.",
-    img: "/images/portfolio.png",
-    href: "https://myportfolio-two-sable-94.vercel.app/",
+    title: "Resume Analyzer",
+    text: "Analyze your resume .",
+    img: "/images/resume.png",
+    href: "https://bharat21e--resume-analyzer-app-mrfwoz.streamlit.app/",
   },
 ];
 
